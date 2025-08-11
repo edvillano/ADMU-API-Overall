@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "segregations": [
+    {
+      "bank_name": "MBTC",
+      "stud_id": "21070065",
+      "payment_type": "CFMBT",
+      "amount": 35000.0,
+      "payment_date": "2024-08-01",
+      "prod_code": "AJHS",
+      "filename": "api_call"
+    },
+    {
+      "bank_name": "BPI",
+      "stud_id": "21080072",
+      "payment_type": "CFBPI",
+      "amount": 25000.0,
+      "payment_date": "2024-08-02",
+      "prod_code": "ASHS",
+      "filename": "api_call_2"
+    },
+    {
+      "bank_name": "BDO",
+      "stud_id": "21090085",
+      "payment_type": "CFBDO",
+      "amount": 15000.0,
+      "payment_date": "2024-08-03",
+      "prod_code": "GS",
+      "filename": "api_call_3"
+    },
+    {
+      "bank_name": "PNB",
+      "stud_id": "21060059",
+      "payment_type": "CFPNB",
+      "amount": 45000.0,
+      "payment_date": "2024-08-04",
+      "prod_code": "COLLEGE",
+      "filename": "api_call_4"
+    }
+  ]
+}

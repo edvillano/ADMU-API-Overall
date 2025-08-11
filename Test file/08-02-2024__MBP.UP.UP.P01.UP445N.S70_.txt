@@ -1,0 +1,34 @@
+METROPOLITAN BANK AND TRUST COMPANY
+BANK ABSTRACT OF DAILY COLLECTION                                                                      TRANSACTION DATE:   08/01/24
+UTILITY COMPANY:    ATENEO DE MANILA JUNIOR HIGH S - 093-3093259751
+DEPOSITORY BRANCH:  093-KATIPUNAN
+ 
+        SUBSCRIBER                     SUBSCRIBER                 REFERENCE       TELEPHONE                MOD CHK DRAWEE  CHK/SEQ
+           NAME                          NUMBER                    NUMBER          NUMBER       AMOUNT     PYT TYP  BANK    NUMBER
+---------------------------  ------------------------------ -------------------- ---------- -------------- --- --- ------ ----------
+ 
+ 
+SERVICING BRANCH:   326-TANDANG SORA
+ 
+RAYMUND COLE BERMUDEZ        21070065                                            0906277536      35,000.00 CSH
+ 
+BRANCH TOTALS: # OF OTC      TRANSACTIONS:                 1
+                                  AMOUNT :            35,000.00
+       # OF MOBILE BANKING   TRANSACTIONS:                 0
+                                  AMOUNT :                 0.00
+       # OF INTERNET BANKING TRANSACTIONS:                 0
+                                  AMOUNT :                 0.00
+                                             -------------------
+                      TOTAL TRANSACTIONS :                 1
+                                  AMOUNT :            35,000.00
+ 
+ 
+GRAND  TOTALS: # OF OTC      TRANSACTIONS:                 1
+                                  AMOUNT :            35,000.00
+       # OF MOBILE BANKING   TRANSACTIONS:                 0
+                                  AMOUNT :                 0.00
+       # OF INTERNET BANKING TRANSACTIONS:                 0
+                                  AMOUNT :                 0.00
+ 
+UTILITY CO. TOTALS:    # OF TRANSACTIONS :                 1
+                                  AMOUNT :            35,000.00
